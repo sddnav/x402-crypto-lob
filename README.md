@@ -1,6 +1,6 @@
 # x402-crypto-lob
 
-A pay-per-request API for a one-minute order book signal on Bybit USDT perpetual contracts, with a public track record.
+A pay-per-request API for a one-minute order book signal on Bybit USDT perpetual contracts, with a public track record. 
 
 * **Payments.** Each request costs 0.01 HBAR on Hedera testnet and is paid through the x402 protocol (HTTP 402). An autonomous agent buys signals without human input.
 * **Verifiability.** Every signal is committed to the Hedera Consensus Service (HCS) before delivery and revealed after its horizon. Anyone can recompute the track record from public data.
