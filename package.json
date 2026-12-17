@@ -1,0 +1,30 @@
+{
+  "name": "x402-crypto-lob",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "create-seller": "tsx scripts/create-seller.ts",
+    "create-topic": "tsx scripts/create-topic.ts",
+    "server": "tsx src/server.ts",
+    "buyer": "tsx src/buyer.ts",
+    "agent": "tsx src/agent.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/*.test.ts"
+  },
+  "dependencies": {
+    "@hiero-ledger/sdk": "2.90.1",
+    "@x402/core": "^2.34.0",
+    "@x402/express": "^2.34.0",
+    "@x402/fetch": "^2.34.0",
+    "@x402/hedera": "^2.34.0",
+    "dotenv": "^16.4.0",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
